@@ -1,0 +1,1 @@
+/home/pablo/Escritorio/Cursos\ gratis/Curso\ de\ Rust_Pildoras\ Informáticas/hola_rust/target/debug/hola_rust: /home/pablo/Escritorio/Cursos\ gratis/Curso\ de\ Rust_Pildoras\ Informáticas/hola_rust/src/main.rs
