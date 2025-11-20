@@ -1,0 +1,1 @@
+/home/pablo/Escritorio/Cursos\ gratis/Curso\ de\ Rust_Pildoras\ Informáticas/fundamentos/target/debug/fundamentos: /home/pablo/Escritorio/Cursos\ gratis/Curso\ de\ Rust_Pildoras\ Informáticas/fundamentos/src/main.rs
