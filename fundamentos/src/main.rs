@@ -1,3 +1,9 @@
 fn main() {
-    println!("Hello, world!");
+    
+    let nombre = String::from("Juan");
+    
+    let dato = nombre;
+
+    println!("{}", dato);
+    
 }
